@@ -11,3 +11,4 @@ Image Classification Using ANN and Deep Learning
 - ## How to Run
 1. Open Image_Classification_Fruits_Vegetables_ANN_DeepLearning.ipynb in Google Colab or Jupyter Notebook.
 2. Configure the dataset path and run the cells in order.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samra-codes786/Fruits-and-Vegetables-Classification/blob/main/Image_Classification_Fruits_Vegetables_ANN_DeepLearning.ipynb)
